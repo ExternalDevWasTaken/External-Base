@@ -1,0 +1,9 @@
+#pragma once
+#include <iostream>
+#include <Windows.h>
+#include <TlHelp32.h>
+#include <d3d11.h>
+#include <string_view>
+#include <thread>
+#include <dwmapi.h>
+#include <cstdint>
